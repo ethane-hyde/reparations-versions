@@ -1,9 +1,9 @@
 {
  "pc": "1.7",
  "android": {
-  "code": 6,
-  "version": "0.6",
-  "sha256": "82bcaa6ac444db1fca87d1aae03f81db8123ccffe8c8424ff3de5dd713fa3273",
+  "code": 7,
+  "version": "0.7",
+  "sha256": "dc9aea5dfc268365f18e38d36dde5c6d867814201e3959360652ad6f0101ffc1",
   "morceaux": 2
  }
 }
